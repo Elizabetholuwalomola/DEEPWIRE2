@@ -1,0 +1,735 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeepWire - The Future Is Deep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.header-section {
+    background-color: var(--color-bg-dark-1);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .header-logo {
+    width: 205px;
+    height: auto;
+  }
+  .header-nav-list {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+  }
+  .button-primary {
+    background-color: var(--color-text-light);
+    color: var(--color-text-dark);
+    padding: 8px 18px;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 18px;
+    transition: opacity 0.3s;
+  }
+  .button-primary:hover {
+    opacity: 0.85;
+  }
+  @media (max-width: 991px) {
+    .header-nav {
+      display: none; /* Simple responsive solution: hide nav on smaller screens */
+    }
+    .header-logo {
+        width: 150px;
+    }
+  }
+
+/* CSS for section section:hero */
+.hero-section {
+    background-image: url('images/c5871377f4613d58a4a0bc81a6191cb0e779f90a.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    min-height: 900px;
+  }
+  .hero-content {
+    max-width: 560px;
+  }
+  .hero-heading {
+    font-family: var(--font-display);
+    font-size: 84px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.84px;
+    margin: 0 0 24px;
+  }
+  .hero-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 991px) {
+    .hero-heading {
+      font-size: 60px;
+    }
+  }
+  @media (max-width: 767px) {
+    .hero-section {
+        min-height: 600px;
+    }
+    .hero-heading {
+      font-size: 48px;
+    }
+    .hero-text {
+      font-size: 18px;
+    }
+  }
+
+/* CSS for section section:features */
+.features-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+  }
+  .features-intro-heading {
+    font-family: var(--font-display);
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.6px;
+    margin: 0;
+  }
+  .features-intro-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .feature-item {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .feature-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .feature-heading {
+    font-family: var(--font-display);
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    margin: 0;
+  }
+  .feature-text {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 991px) {
+    .features-intro-heading { font-size: 48px; }
+    .feature-heading { font-size: 32px; }
+  }
+  @media (max-width: 767px) {
+    .features-intro-heading { font-size: 40px; }
+    .feature-heading { font-size: 28px; }
+  }
+
+/* CSS for section section:fireside-chats */
+.fireside-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .fireside-heading {
+    font-family: var(--font-display);
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.48px;
+    margin: 0;
+  }
+  .fireside-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .fireside-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .fireside-list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 18px;
+  }
+  .fireside-list img {
+    width: 16px;
+    height: 16px;
+  }
+  .fireside-image {
+    border-radius: 16px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  @media (max-width: 991px) {
+    .fireside-heading { font-size: 40px; }
+  }
+  @media (max-width: 767px) {
+    .fireside-heading { font-size: 36px; }
+    .fireside-text { font-size: 18px; }
+  }
+
+/* CSS for section section:summit */
+#summit .grid-2-col {
+    grid-template-columns: 1fr 1fr;
+  }
+  @media (max-width: 991px) {
+    #summit .grid-2-col {
+        grid-template-columns: 1fr;
+    }
+    .summit-image-wrapper {
+        order: 2;
+    }
+    .summit-content {
+        order: 1;
+    }
+  }
+  .summit-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .summit-tagline {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .summit-heading {
+    font-family: var(--font-display);
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.6px;
+    margin: 0;
+  }
+  .summit-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .summit-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .summit-list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 18px;
+  }
+  .summit-list img {
+    width: 24px;
+    height: 24px;
+  }
+  .summit-image {
+    border-radius: 16px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  @media (max-width: 991px) {
+    .summit-heading { font-size: 48px; }
+  }
+  @media (max-width: 767px) {
+    .summit-heading { font-size: 40px; }
+    .summit-text { font-size: 18px; }
+  }
+
+/* CSS for section section:why-la */
+.why-la-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .why-la-heading {
+    font-family: var(--font-display);
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.6px;
+    margin: 0;
+  }
+  .why-la-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .why-la-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 32px;
+  }
+  .why-la-feature-item {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .why-la-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .why-la-subheading {
+    font-family: var(--font-display);
+    font-size: 26px;
+    line-height: 1.1;
+    margin: 0;
+  }
+  .why-la-feature-item p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .why-la-image {
+    border-radius: 16px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  @media (max-width: 991px) {
+    .why-la-heading { font-size: 48px; }
+  }
+  @media (max-width: 767px) {
+    .why-la-heading { font-size: 40px; }
+    .why-la-text { font-size: 18px; }
+    .why-la-features { grid-template-columns: 1fr; gap: 32px; }
+  }
+
+/* CSS for section section:powered-by */
+.powered-by-section {
+    background-image: url('images/c01cc75640baa88346cbf467576bca3da8fbcf57.png');
+    background-size: cover;
+    background-position: center;
+  }
+  .powered-by-content {
+    max-width: 768px;
+  }
+  .powered-by-heading {
+    font-family: var(--font-display);
+    font-size: 84px;
+    line-height: 1;
+    letter-spacing: -0.84px;
+    margin: 0 0 24px;
+  }
+  .powered-by-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 991px) {
+    .powered-by-heading { font-size: 60px; }
+  }
+  @media (max-width: 767px) {
+    .powered-by-heading { font-size: 48px; }
+    .powered-by-text { font-size: 18px; }
+  }
+
+/* CSS for section section:cta */
+.cta-section {
+    background-image: url('images/45371ca5561f25cfe66ddb7ac658726d818d420b.png');
+    background-size: cover;
+    background-position: center;
+  }
+  .cta-content {
+    max-width: 768px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .cta-heading {
+    font-family: var(--font-display);
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.6px;
+    margin: 0;
+  }
+  .cta-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .cta-form {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+  }
+  .cta-input {
+    flex-grow: 1;
+    background-color: transparent;
+    border: 1px solid var(--color-text-light);
+    padding: 12px 16px;
+    font-size: 18px;
+    color: var(--color-text-light);
+    border-radius: 8px;
+  }
+  .cta-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+  .cta-button {
+    padding: 12px 24px;
+  }
+  .cta-terms {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 767px) {
+    .cta-heading { font-size: 40px; }
+    .cta-text { font-size: 18px; }
+    .cta-form { flex-direction: column; }
+  }
+
+/* CSS for section section:contact */
+.contact-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+  }
+  .contact-intro {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .contact-tagline {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .contact-heading {
+    font-family: var(--font-display);
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.6px;
+    margin: 0;
+  }
+  .contact-subheading {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .contact-item {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .contact-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .contact-item-heading {
+    font-family: var(--font-display);
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    margin: 0;
+  }
+  .contact-item p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .contact-link {
+    font-size: 18px;
+    text-decoration: underline;
+  }
+  @media (max-width: 991px) {
+    .contact-heading { font-size: 48px; }
+    .contact-item-heading { font-size: 32px; }
+  }
+  @media (max-width: 767px) {
+    .contact-heading { font-size: 40px; }
+    .contact-item-heading { font-size: 28px; }
+  }
+
+/* CSS for section section:footer */
+.footer-section {
+    background-color: var(--color-bg-dark-4);
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+  .footer-logo {
+    width: 137px;
+    height: auto;
+  }
+  .footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .footer-divider {
+    border: none;
+    height: 2px;
+    background-color: var(--color-text-light);
+    width: 100%;
+  }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+  }
+  .footer-copyright {
+    margin: 0;
+  }
+  .footer-legal-links {
+    display: flex;
+    gap: 24px;
+  }
+  @media (max-width: 767px) {
+    .footer-bottom {
+      flex-direction: column;
+      gap: 24px;
+      text-align: center;
+    }
+    .footer-legal-links {
+      flex-direction: column;
+      gap: 16px;
+    }
+  }
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="header-section">
+  <div class="container header-container">
+    <a href="#" class="header-logo-link">
+      <img src="images/0c7708640aa61105bcdaefbb6fa2c301e746d80d.png" alt="Company Logo" class="header-logo">
+    </a>
+    <nav class="header-nav">
+      <ul class="header-nav-list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#fireside-chats">Fireside Chats</a></li>
+        <li><a href="#summit">DeepWire Summit</a></li>
+        <li><a href="#why-la">Why LA</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="button-primary">Sponsor</a>
+  </div>
+</header>
+<section id="hero" class="hero-section">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-heading">
+        <span style="display: block; margin-top: 1rem;">DEEPWIRE</span> <br />
+        THE FUTURE IS <br />
+        DEEP
+      </h1>
+
+      <p class="hero-text">At DeepWire, we unite deep-tech, AI, and visionary founders to explore groundbreaking possibilities. Join us, hosted by Amaete Venture Studios, as we redefine innovation.</p>
+    </div>
+  </div>
+</section>
+<section id="about" class="features-section section-padding" style="background-color: var(--color-bg-dark-2);">
+  <div class="container">
+    <div class="features-intro grid-2-col">
+      <h2 class="features-intro-heading">Where Visionaries Connect and Collaborate</h2>
+      <p class="features-intro-text">DeepWire is a unique summit-meets-salon experience that unites innovators from various fields. Here, fund managers, deep-tech founders, AI builders, and operator-investors come together for strategic collisions and meaningful connections. This is where ideas flourish and the future is shaped.</p>
+    </div>
+    <div class="features-grid grid-3-col">
+      <div class="feature-item">
+        <img src="images/9204_1305.svg" alt="Strategy Icon" class="feature-icon">
+        <h3 class="feature-heading">Strategic Collisions for Groundbreaking Ideas</h3>
+        <p class="feature-text">Engage in real conversations that spark innovation.</p>
+      </div>
+      <div class="feature-item">
+        <img src="images/9204_1309.svg" alt="Insights Icon" class="feature-icon">
+        <h3 class="feature-heading">Founder-Focused Access to Resources and Networks</h3>
+        <p class="feature-text">Gain insights and support tailored for builders.</p>
+      </div>
+      <div class="feature-item">
+        <img src="images/9204_1313.svg" alt="Transform Icon" class="feature-icon">
+        <h3 class="feature-heading">Join Us in Shaping the Future</h3>
+        <p class="feature-text">Apply now to be part of this transformative experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="fireside-chats" class="section-padding" style="background-color: var(--color-bg-dark-3);">
+  <div class="container grid-2-col">
+    <div class="fireside-content">
+      <h2 class="fireside-heading">Fireside Chats<br>Engaging Conversations with Innovators and Visionaries</h2>
+      <p class="fireside-text">Join us for fireside chats featuring deep-tech operators and frontier investors. These sessions are designed for real, unscripted discussions that challenge conventional thinking.</p>
+      <ul class="fireside-list">
+        <li><img src="images/9204_2611.svg" alt="Icon"><span>Connect with leading AI startup founders.</span></li>
+        <li><img src="images/9204_2615.svg" alt="Icon"><span>Engage with deep-tech operators and their insights.</span></li>
+        <li><img src="images/9204_2619.svg" alt="Icon"><span>Learn from mission-driven technologists and their experiences.</span></li>
+      </ul>
+    </div>
+    <div class="fireside-image-wrapper">
+      <img src="images/f7377f8b3e5c3f09cc2942de5e13169caf68429b.png" alt="Fireside chat session" class="fireside-image">
+    </div>
+  </div>
+</section>
+<section id="summit" class="section-padding" style="background-color: var(--color-bg-dark-4);">
+  <div class="container grid-2-col">
+    <div class="summit-image-wrapper">
+      <img src="images/e8f6e1503bec0c55f270750902856338d333a03d.png" alt="Abstract digital world map" class="summit-image">
+    </div>
+    <div class="summit-content">
+      <p class="summit-tagline">Summit</p>
+      <h2 class="summit-heading">Join Us at the DeepWire Summit 2026</h2>
+      <p class="summit-text">The DeepWire Summit is an exclusive, invite-only event that gathers the brightest minds in deep-tech and AI. Experience two days of insightful discussions and networking with pioneers in the field.</p>
+      <ul class="summit-list">
+        <li><img src="images/9204_2648.svg" alt="Icon"><span>Connect with innovators shaping the future of technology.</span></li>
+        <li><img src="images/9204_2652.svg" alt="Icon"><span>Engage in meaningful conversations with industry leaders.</span></li>
+        <li><img src="images/9204_2656.svg" alt="Icon"><span>Explore cutting-edge advancements in applied AI and bio.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="why-la" class="section-padding" style="background-color: var(--color-bg-dark-5);">
+  <div class="container grid-2-col">
+    <div class="why-la-content">
+      <h2 class="why-la-heading">Why Los Angeles Is the Place to Be</h2>
+      <p class="why-la-text">L.A. is a vibrant hub that fuses creative risk with technological ambition. It serves as a launchpad for visionary founders across diverse sectors.</p>
+      <div class="why-la-features">
+        <div class="why-la-feature-item">
+          <img src="images/9204_3141.svg" alt="Trending Up Icon" class="why-la-icon">
+          <h4 class="why-la-subheading">Cultural Momentum</h4>
+          <p>A city that embraces innovation and welcomes outsiders to thrive.</p>
+        </div>
+        <div class="why-la-feature-item">
+          <img src="images/9204_3145.svg" alt="Biotech Icon" class="why-la-icon">
+          <h4 class="why-la-subheading">Diverse Opportunities</h4>
+          <p>From aerospace to biotech, L.A. is a launchpad for groundbreaking ideas.</p>
+        </div>
+      </div>
+    </div>
+    <div class="why-la-image-wrapper">
+      <img src="images/dc135bd54304b4fee62f5db8982c1319dbe77c85.png" alt="Los Angeles cityscape at night" class="why-la-image">
+    </div>
+  </div>
+</section>
+<section id="powered-by" class="powered-by-section section-padding">
+  <div class="container">
+    <div class="powered-by-content">
+      <h2 class="powered-by-heading">Powered by Amaete Venture Studios</h2>
+      <p class="powered-by-text">We co-build and invest in AI and deep-tech companies built by the underestimated. Our goal? Help the best solo founders ship, scale, and stay sane, without selling out.<br><br>DeepWire is where our network gets activated.</p>
+    </div>
+  </div>
+</section>
+<section id="cta" class="cta-section section-padding">
+  <div class="container">
+    <div class="cta-content">
+      <h2 class="cta-heading">Join the DeepWire Community</h2>
+      <p class="cta-text">Stay updated on the latest innovations and events in deep-tech and AI. Join us!</p>
+      <form class="cta-form">
+        <input type="email" placeholder="Enter your email" class="cta-input">
+        <button type="submit" class="button-primary cta-button">Sign Up</button>
+      </form>
+      <p class="cta-terms">By clicking Sign Up you're confirming that you agree with our Terms and Conditions.</p>
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact-section section-padding" style="background-color: var(--color-bg-light); color: var(--color-text-dark);">
+  <div class="container">
+    <div class="contact-intro">
+      <p class="contact-tagline">Connect</p>
+      <h2 class="contact-heading">Get in Touch</h2>
+      <p class="contact-subheading">We'd love to hear from you!</p>
+    </div>
+    <div class="contact-grid grid-3-col">
+      <div class="contact-item">
+        <img src="images/9204_3168.svg" alt="Email Icon" class="contact-icon">
+        <h3 class="contact-item-heading">Email</h3>
+        <p>Reach out to us with any questions or inquiries.</p>
+        <a href="mailto:deepwire@amaete.com" class="contact-link">deepwire@amaete.com</a>
+      </div>
+      <div class="contact-item">
+        <img src="images/9204_3176.svg" alt="Phone Icon" class="contact-icon">
+        <h3 class="contact-item-heading">Let’s Talk</h3>
+        <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+      </div>
+      <div class="contact-item">
+        <img src="images/9204_3184.svg" alt="Location Icon" class="contact-icon">
+        <h3 class="contact-item-heading">Where We Build</h3>
+        <p>Based in California. Building globally.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="footer" class="footer-section">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <a href="#" class="footer-logo-link">
+        <img src="images/0c7708640aa61105bcdaefbb6fa2c301e746d80d.png" alt="DeepWire Logo" class="footer-logo">
+      </a>
+      <nav class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#fireside-chats">Fireside Chats</a>
+        <a href="#summit">DeepWire Summit</a>
+        <a href="#why-la">Why LA</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2025 DeepWire. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
